@@ -62,7 +62,7 @@ spec:
           main:
             image:
               repository: docker.io/gotenberg/gotenberg
-              tag: 9.9.1
+              tag: 9.10.1
             args:
             - gotenberg
             - "--chromium-disable-javascript=true"
@@ -77,7 +77,7 @@ spec:
           main:
             image:
               repository: docker.io/apache/tika
-              tag: 3.3.3.1
+              tag: 3.4.0.0
             resources:
               requests:
                 memory: 320Mi

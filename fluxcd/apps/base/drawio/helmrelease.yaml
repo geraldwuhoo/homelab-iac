@@ -20,7 +20,7 @@ spec:
           main:
             image:
               repository: docker.io/jgraph/drawio
-              tag: 32.7.4
+              tag: 32.7.7
             resources:
               requests:
                 memory: 352Mi
