@@ -6,7 +6,7 @@ terraform {
     }
     hcloud = {
       source  = "hetznercloud/hcloud"
-      version = "1.70.2"
+      version = "1.72.0"
     }
     cloudflare = {
       source  = "cloudflare/cloudflare"
