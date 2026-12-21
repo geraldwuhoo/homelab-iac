@@ -7,7 +7,7 @@ spec:
   chart:
     spec:
       chart: lubelogger
-      version: 1.4.10
+      version: 1.4.11
       sourceRef:
         kind: HelmRepository
         name: anza-labs
